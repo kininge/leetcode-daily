@@ -55,6 +55,7 @@ Click a problem to view your notes & solution.
 - [![2196](https://img.shields.io/badge/2196-Create_Binary_Tree_From_Descriptions-yellow)](/problems/2196.md)
 - [![2211](https://img.shields.io/badge/2211-Count_Collisions_on_a_Road-yellow)](/problems/2211.md)
 - [![2221](https://img.shields.io/badge/2221-Find_Triangular_Sum_of_an_Array-yellow)](/problems/2221.md)
+- [![2256](https://img.shields.io/badge/2256-Minimum_Average_Difference-yellow)](/problems/2256.md)
 - [![2257](https://img.shields.io/badge/2257-Count_Unguarded_Cells_in_the_Grid-yellow)](/problems/2257.md)
 - [![2265](https://img.shields.io/badge/2265-Count_Nodes_Equal_to_Average_of_Subtree-yellow)](/problems/2265.md)
 - [![2300](https://img.shields.io/badge/2300-Successful_Pairs_of_Spells_and_Potions-yellow)](/problems/2300.md)

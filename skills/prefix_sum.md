@@ -8,6 +8,7 @@ Click a problem to view your notes & solution
 - [![1732](https://img.shields.io/badge/1732-Find_the_Highest_Altitude-brightgreen)](/problems/1732.md)
 - [![1930](https://img.shields.io/badge/1930-Unique_Length_3_Palindromic_Subsequences-yellow)](/problems/1930.md)
 - [![2106](https://img.shields.io/badge/2106-Maximum_Fruits_Harvested_After_at_Most_K_Steps-red)](/problems/2106.md)
+- [![2256](https://img.shields.io/badge/2256-Minimum_Average_Difference-yellow)](/problems/2256.md)
 - [![2536](https://img.shields.io/badge/2536-Increment_Submatrices_by_One-yellow)](/problems/2536.md)
 - [![2574](https://img.shields.io/badge/2574-Left_and_Right_Sum_Differences-brightgreen)](/problems/2574.md)
 - [![2657](https://img.shields.io/badge/2657-Find_the_Prefix_Common_Array_of_Two_Arrays-yellow)](/problems/2657.md)
