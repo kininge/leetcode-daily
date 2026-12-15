@@ -42,6 +42,7 @@ Click a problem to view your notes & solution.
 - [![1871](https://img.shields.io/badge/1871-Jump_Game_VII-yellow)](/problems/1871.md)
 - [![1914](https://img.shields.io/badge/1914-Cyclically_Rotating_a_Grid-yellow)](/problems/1914.md)
 - [![1930](https://img.shields.io/badge/1930-Unique_Length_3_Palindromic_Subsequences-yellow)](/problems/1930.md)
+- [![1992](https://img.shields.io/badge/1992-Find_All_Groups_of_Farmland-yellow)](/problems/1992.md)
 - [![2043](https://img.shields.io/badge/2043-Simple_Bank_System-yellow)](/problems/2043.md)
 - [![2048](https://img.shields.io/badge/2048-Next_Greater_Numerically_Balanced_Number-yellow)](/problems/2048.md)
 - [![2054](https://img.shields.io/badge/2054-Two_Best_Non_Overlapping_Events-yellow)](/problems/2054.md)
