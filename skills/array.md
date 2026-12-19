@@ -32,6 +32,7 @@ Click a problem to view your notes & solution
 - [![1658](https://img.shields.io/badge/1658-Minimum_Operations_to_Reduce_X_to_Zero-yellow)](/problems/1658.md)
 - [![1732](https://img.shields.io/badge/1732-Find_the_Highest_Altitude-brightgreen)](/problems/1732.md)
 - [![1752](https://img.shields.io/badge/1752-Check_if_Array_Is_Sorted_and_Rotated-brightgreen)](/problems/1752.md)
+- [![1961](https://img.shields.io/badge/1961-Check_If_String_Is_a_Prefix_of_Array-brightgreen)](/problems/1961.md)
 - [![1979](https://img.shields.io/badge/1979-Find_Greatest_Common_Divisor_of_Array-brightgreen)](/problems/1979.md)
 - [![1992](https://img.shields.io/badge/1992-Find_All_Groups_of_Farmland-yellow)](/problems/1992.md)
 - [![2076](https://img.shields.io/badge/2076-Process_Restricted_Friend_Requests-red)](/problems/2076.md)
