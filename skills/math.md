@@ -5,6 +5,7 @@ Click a problem to view your notes & solution
 - [![66](https://img.shields.io/badge/66-Plus_One-brightgreen)](/problems/66.md)
 - [![166](https://img.shields.io/badge/166-Fraction_to_Recurring_Decimal-yellow)](/problems/166.md)
 - [![231](https://img.shields.io/badge/231-Power_of_Two-brightgreen)](/problems/231.md)
+- [![319](https://img.shields.io/badge/319-Bulb_Switcher-yellow)](/problems/319.md)
 - [![326](https://img.shields.io/badge/326-Power_of_Three-brightgreen)](/problems/326.md)
 - [![342](https://img.shields.io/badge/342-Power_of_Four-brightgreen)](/problems/342.md)
 - [![679](https://img.shields.io/badge/679-24_Game-red)](/problems/679.md)
