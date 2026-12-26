@@ -5,15 +5,15 @@
   <!-- All problem solved data -->
   <g transform="translate(280, 120)" text-anchor="middle">
     <!-- total problems solved -->
-    <text font-size="70" font-weight="600" font-family="Inter, Arial, Helvetica, sans-serif" fill="#ffffff" dominant-baseline="end">229</text>
+    <text font-size="70" font-weight="600" font-family="Inter, Arial, Helvetica, sans-serif" fill="#ffffff" dominant-baseline="end">230</text>
     <!-- total problems -->
-    <text font-size="25" font-weight="600" font-family="Inter, Arial, Helvetica, sans-serif" fill="#767676" dominant-baseline="end" dx="100">/ 4142</text>
+    <text font-size="25" font-weight="600" font-family="Inter, Arial, Helvetica, sans-serif" fill="#767676" dominant-baseline="end" dx="100">/ 4152</text>
   </g>
 
   <!-- horizontal bar represents each section problem solved -->
   <g transform="translate(16, 184)">
-    <rect x="0" y="0" width="248.0349344978166" height="20" fill="#1cbaba" rx="4" /> 
-    <rect x="252.0349344978166" y="0" width="272.83842794759823" height="20" fill="#ffb700" rx="4" />
-    <rect x="528.8733624454148" y="0" width="47.12663755458515" height="20" fill="#f63737" rx="4" />
+    <rect x="0" y="0" width="249.42608695652174" height="20" fill="#1cbaba" rx="4" /> 
+    <rect x="253.42608695652174" y="0" width="271.6521739130435" height="20" fill="#ffb700" rx="4" />
+    <rect x="529.0782608695653" y="0" width="46.92173913043478" height="20" fill="#f63737" rx="4" />
   </g>
 </svg>

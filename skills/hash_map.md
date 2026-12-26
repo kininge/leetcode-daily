@@ -45,3 +45,4 @@ Click a problem to view your notes & solution
 - [![3623](https://img.shields.io/badge/3623-Count_Number_of_Trapezoids_I-yellow)](/problems/3623.md)
 - [![3718](https://img.shields.io/badge/3718-Smallest_Missing_Multiple_of_K-brightgreen)](/problems/3718.md)
 - [![3731](https://img.shields.io/badge/3731-Find_Missing_Elements-brightgreen)](/problems/3731.md)
+- [![3842](https://img.shields.io/badge/3842-Toggle_Light_Bulbs-brightgreen)](/problems/3842.md)
