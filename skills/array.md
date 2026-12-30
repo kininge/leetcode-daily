@@ -35,6 +35,7 @@ Click a problem to view your notes & solution
 - [![1961](https://img.shields.io/badge/1961-Check_If_String_Is_a_Prefix_of_Array-brightgreen)](/problems/1961.md)
 - [![1979](https://img.shields.io/badge/1979-Find_Greatest_Common_Divisor_of_Array-brightgreen)](/problems/1979.md)
 - [![1992](https://img.shields.io/badge/1992-Find_All_Groups_of_Farmland-yellow)](/problems/1992.md)
+- [![2053](https://img.shields.io/badge/2053-Kth_Distinct_String_in_an_Array-brightgreen)](/problems/2053.md)
 - [![2076](https://img.shields.io/badge/2076-Process_Restricted_Friend_Requests-red)](/problems/2076.md)
 - [![2089](https://img.shields.io/badge/2089-Find_Target_Indices_After_Sorting_Array-brightgreen)](/problems/2089.md)
 - [![2091](https://img.shields.io/badge/2091-Removing_Minimum_and_Maximum_From_Array-yellow)](/problems/2091.md)
