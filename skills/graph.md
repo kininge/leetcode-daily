@@ -5,6 +5,7 @@ Click a problem to view your notes & solution
 - [![407](https://img.shields.io/badge/407-Trapping_Rain_Water_II-red)](/problems/407.md)
 - [![1340](https://img.shields.io/badge/1340-Jump_Game_V-red)](/problems/1340.md)
 - [![1345](https://img.shields.io/badge/1345-Jump_Game_IV-red)](/problems/1345.md)
+- [![1791](https://img.shields.io/badge/1791-Find_Center_of_Star_Graph-brightgreen)](/problems/1791.md)
 - [![2492](https://img.shields.io/badge/2492-Minimum_Score_of_a_Path_Between_Two_Cities-yellow)](/problems/2492.md)
 - [![2685](https://img.shields.io/badge/2685-Count_the_Number_of_Complete_Components-yellow)](/problems/2685.md)
 - [![2812](https://img.shields.io/badge/2812-Find_the_Safest_Path_in_a_Grid-yellow)](/problems/2812.md)

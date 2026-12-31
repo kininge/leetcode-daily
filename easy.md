@@ -39,6 +39,7 @@ Click a problem to view your notes & solution.
 - [![1732](https://img.shields.io/badge/1732-Find_the_Highest_Altitude-brightgreen)](/problems/1732.md)
 - [![1752](https://img.shields.io/badge/1752-Check_if_Array_Is_Sorted_and_Rotated-brightgreen)](/problems/1752.md)
 - [![1758](https://img.shields.io/badge/1758-Minimum_Changes_To_Make_Alternating_Binary_String-brightgreen)](/problems/1758.md)
+- [![1791](https://img.shields.io/badge/1791-Find_Center_of_Star_Graph-brightgreen)](/problems/1791.md)
 - [![1925](https://img.shields.io/badge/1925-Count_Square_Sum_Triples-brightgreen)](/problems/1925.md)
 - [![1935](https://img.shields.io/badge/1935-Maximum_Number_of_Words_You_Can_Type-brightgreen)](/problems/1935.md)
 - [![1961](https://img.shields.io/badge/1961-Check_If_String_Is_a_Prefix_of_Array-brightgreen)](/problems/1961.md)
