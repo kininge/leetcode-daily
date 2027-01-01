@@ -6,6 +6,7 @@ Click a problem to view your notes & solution.
 - [![66](https://img.shields.io/badge/66-Plus_One-brightgreen)](/problems/66.md)
 - [![118](https://img.shields.io/badge/118-Pascals_Triangle-brightgreen)](/problems/118.md)
 - [![231](https://img.shields.io/badge/231-Power_of_Two-brightgreen)](/problems/231.md)
+- [![278](https://img.shields.io/badge/278-First_Bad_Version-brightgreen)](/problems/278.md)
 - [![326](https://img.shields.io/badge/326-Power_of_Three-brightgreen)](/problems/326.md)
 - [![342](https://img.shields.io/badge/342-Power_of_Four-brightgreen)](/problems/342.md)
 - [![628](https://img.shields.io/badge/628-Maximum_Product_of_Three_Numbers-brightgreen)](/problems/628.md)
