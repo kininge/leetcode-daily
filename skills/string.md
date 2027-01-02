@@ -19,6 +19,7 @@ Click a problem to view your notes & solution
 - [![1614](https://img.shields.io/badge/1614-Maximum_Nesting_Depth_of_the_Parentheses-brightgreen)](/problems/1614.md)
 - [![1689](https://img.shields.io/badge/1689-Partitioning_Into_Minimum_Number_Of_Deci-Binary_Numbers-yellow)](/problems/1689.md)
 - [![1758](https://img.shields.io/badge/1758-Minimum_Changes_To_Make_Alternating_Binary_String-brightgreen)](/problems/1758.md)
+- [![1796](https://img.shields.io/badge/1796-Second_Largest_Digit_in_a_String-brightgreen)](/problems/1796.md)
 - [![1930](https://img.shields.io/badge/1930-Unique_Length_3_Palindromic_Subsequences-yellow)](/problems/1930.md)
 - [![1935](https://img.shields.io/badge/1935-Maximum_Number_of_Words_You_Can_Type-brightgreen)](/problems/1935.md)
 - [![1961](https://img.shields.io/badge/1961-Check_If_String_Is_a_Prefix_of_Array-brightgreen)](/problems/1961.md)
